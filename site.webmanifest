@@ -1,0 +1,28 @@
+{
+  "name": "Fundación Sarita Moya",
+  "short_name": "Sarita Moya",
+  "description": "Salud comunitaria, ayuda humanitaria, educación y voluntariado en Quito, Ecuador.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#8C1D4E",
+  "lang": "es-EC",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "assets/images/logo.webp",
+      "sizes": "192x192 512x512",
+      "type": "image/webp"
+    },
+    {
+      "src": "assets/images/logo.jpeg",
+      "sizes": "192x192 512x512",
+      "type": "image/jpeg"
+    }
+  ],
+  "categories": [
+    "social",
+    "education",
+    "community"
+  ]
+}

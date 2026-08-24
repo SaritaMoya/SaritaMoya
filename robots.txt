@@ -1,0 +1,8 @@
+# Robots.txt — Fundación Sarita Moya (Quito, Ecuador)
+# Permite el rastreo completo para motores de búsqueda (Google, Bing, Yahoo, etc.)
+
+User-agent: *
+Allow: /
+
+# Sitemap oficial del sitio
+Sitemap: https://fundacionsaritamoya.org/sitemap.xml
