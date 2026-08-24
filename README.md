@@ -150,6 +150,36 @@ npx serve .
 * Instalar la extensión **Live Server**.
 * Hacer clic derecho en `index.html` → **Open with Live Server**.
 
+## 🔍 Arquitectura SEO y Trazado de Conversiones (Analytics)
+
+El sitio cuenta con una implementación integral de **SEO Técnico, SEO On-Page, SEO Local y Medición de Eventos**:
+
+### 1. SEO Técnico y Rastreabilidad
+* **`sitemap.xml`:** Mapa del sitio estandarizado con indexación de páginas y extensiones para **Google Imágenes** (`<image:image>`).
+* **`robots.txt`:** Instrucciones optimizadas para Googlebot, Bingbot y rastreadores web con enlace al sitemap.
+* **`site.webmanifest`:** Configuración PWA para identificación como aplicación móvil en motores de búsqueda.
+* **URLs Canónicas (`rel="canonical"`):** Evita contenido duplicado en todas las subpáginas.
+* **Metadatos Open Graph & Twitter Cards:** Vistas previas enriquecidas al compartir enlaces en WhatsApp, Facebook, LinkedIn y X (Twitter).
+* **SEO Local (Quito, Ecuador):** Etiquetas `geo.region`, `geo.placename`, `geo.position` y coordenadas `ICBM`.
+
+### 2. Datos Estructurados Schema.org (JSON-LD)
+* **Portada (`index.html`):** Entidad `NGO` / `NonprofitOrganization` con datos de contacto, logo, slogan y áreas de conocimiento + esquema `WebSite`.
+* **Nosotros (`nosotros.html`):** Esquema `AboutPage`, `BreadcrumbList` y entidad `Person` para el legado histórico.
+* **Programas (`programas.html`):** Esquema `CollectionPage`, `BreadcrumbList` e `ItemList` detallando los 4 programas sociales.
+* **Valores (`valores.html`):** Esquema `WebPage` y `BreadcrumbList`.
+* **Transparencia (`transparencia.html`):** Esquema `WebPage`, `BreadcrumbList` y datos jurídicos.
+* **Contacto (`contacto.html`):** Esquema `ContactPage`, `BreadcrumbList` y **`FAQPage`** para activación de preguntas frecuentes en los resultados enriquecidos (Rich Snippets) de Google.
+
+### 3. Sistema de Trazado y Analítica (`assets/js/tracker.js`)
+Módulo ligero en JavaScript que rastrea automáticamente eventos clave sin ralentizar la carga:
+* **Generación de Leads WhatsApp:** Captura clics identificando el tema consultado (*Voluntariado, Donaciones, Brigadas, Información General*).
+* **Canales de Contacto Directo:** Trazado de clics en números telefónicos (`tel:`) y correos electrónicos (`mailto:`).
+* **Descarga de Documentos:** Trazado de clics en archivos PDF en la sección de Transparencia.
+* **Interacción con FAQ:** Mide qué preguntas frecuentes son abiertas para conocer las principales dudas ciudadanas.
+* **Profundidad de Scroll (Scroll Depth):** Hitos al 25%, 50%, 75% y 90% de lectura.
+* **Tiempo de Permanencia:** Registros de lectura activa a los 15s, 30s, 60s y 120s.
+* **Compatibilidad Universal:** Listo para **Google Analytics 4** (`gtag`) y **Google Tag Manager** (`dataLayer`), con consola interactiva `[Trazado SEO]` para pruebas locales.
+
 ---
 
 ## 🌐 Despliegue en Producción
