@@ -1,0 +1,12 @@
+# Sistema Operativo
+.DS_Store
+Thumbs.db
+
+# Editores / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
