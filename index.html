@@ -1,140 +1,346 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" class="no-js">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fundación Sarita Moya — Ayuda y Esperanza</title>
-    <link rel="stylesheet" href="estilos.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fundación Sarita Moya — Con nobleza y voluntad</title>
+<meta name="description" content="Fundación Sarita Moya, Quito (Ecuador). Salud, ayuda humanitaria, educación y voluntariado para personas y comunidades en situación de vulnerabilidad.">
+<meta name="theme-color" content="#FFFFFF">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fundación Sarita Moya">
+<meta property="og:description" content="Con tu nobleza y voluntad cuidamos de quienes más nos necesitan.">
+<meta property="og:image" content="assets/images/SaritaMoya.jpeg">
+<meta property="og:locale" content="es_EC">
+
+<link rel="icon" type="image/webp" href="assets/images/logo.webp">
+<link rel="icon" type="image/jpeg" href="assets/images/logo.jpeg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Public+Sans:wght@400;500;600;700&display=swap">
+
+<link rel="preload" as="image" href="assets/images/salud.webp" fetchpriority="high">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/animejs@4.5.0/+esm">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script>
+/* Los bloques solo se ocultan si la animación va a poder ejecutarse: con módulos
+   ES disponibles, fuera de file:// y sin preferencia de movimiento reducido. */
+(function () {
+  var raiz = document.documentElement;
+  raiz.classList.remove('no-js');
+  if (location.protocol === 'file:' || !('noModule' in HTMLScriptElement.prototype)) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  raiz.classList.add('animar');
+  setTimeout(function () {
+    if (!raiz.dataset.animando) raiz.classList.remove('animar');
+  }, 3000);
+})();
+</script>
 </head>
 <body>
 
-<!-- 🔹 BARRA DE NAVEGACIÓN -->
-<nav class="barra-navegacion">
-    <div class="contenedor-nav">
-        <img src="logo.jpeg" alt="Logo Fundación" class="logo-nav">
-        <ul class="menu-navegacion">
-            <li><a href="#inicio">Inicio</a></li>
-            <li><a href="#nosotros">Nosotros</a></li>
-            <li><a href="#programas">Programas</a></li>
-            <li><a href="#valores">Valores</a></li>
-            <li><a href="#contacto">Contacto</a></li>
-        </ul>
-    </div>
-</nav>
+<a class="salto-contenido" href="#inicio">Saltar al contenido</a>
 
-<!-- 🔹 CABECERA / PORTADA -->
-<header id="inicio" class="cabecera-principal">
-    <div class="contenido-cabecera">
-        <h1>Fundación Sarita Moya</h1>
-        <p class="eslogan">"Con tu nobleza y voluntad cuidamos de quienes más nos necesitan"</p>
-        <p class="frase-destacada">"Toda nuestra humanidad depende de reconocer nuestra humanidad en los demás"</p>
-        <a href="#nosotros" class="boton-principal">Conoce más</a>
-    </div>
+<!-- ═══════════ NAVEGACIÓN ═══════════ -->
+<header class="nav" data-nav>
+  <div class="nav__inner">
+    <a href="index.html" class="nav__marca">
+      <picture>
+        <source srcset="assets/images/logo.webp" type="image/webp">
+        <img src="assets/images/logo.jpeg" alt="Logo Fundación Sarita Moya" width="44" height="44" class="nav__logo">
+      </picture>
+      <span class="nav__nombre">Fundación<br><em>Sarita Moya</em></span>
+    </a>
+
+    <nav class="nav__menu" id="menu-principal" aria-label="Navegación principal">
+      <ul class="nav__lista">
+        <li><a href="index.html" aria-current="page">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="programas.html">Programas</a></li>
+        <li><a href="valores.html">Valores</a></li>
+        <li><a href="transparencia.html">Transparencia</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+      <a href="contacto.html" class="boton boton--solido nav__cta">Ser voluntario</a>
+    </nav>
+
+    <button class="nav__toggle" data-toggle aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+      <span class="nav__barra"></span>
+      <span class="nav__barra"></span>
+    </button>
+  </div>
 </header>
 
-<main class="contenedor-pagina">
+<main id="inicio">
 
-    <!-- 🔹 SECCIÓN: QUIENES SOMOS -->
-    <section id="nosotros" class="seccion-estilo-1">
-        <div class="contenido-seccion">
-            <div class="texto-seccion">
-                <h2>¿Quiénes Somos?</h2>
-                <p>La <strong>Fundación Sarita Moya</strong> nació en Quito, Ecuador, con el firme propósito de servir a quienes más lo necesitan. Guiados por valores de nobleza, solidaridad y compromiso social, trabajamos día a día para mejorar la calidad de vida de personas, familias y comunidades en situación de vulnerabilidad.</p>
-                <p>Inspirados en el espíritu de ayuda y amor al prójimo, demostramos que cuando nos unimos con voluntad y corazón, podemos transformar realidades.</p>
-            </div>
-            <div class="imagen-seccion">
-                <img src="SaritaMoya.jpeg" alt="Fundación Sarita Moya">
-            </div>
-        </div>
-    </section>
+  <!-- ═══════════ PORTADA ═══════════ -->
+  <section class="portada">
+    <div class="portada__texto">
+      <p class="epigrafe" data-hero="1">
+        <span class="epigrafe__linea" data-hero-rule></span>
+        Quito · Ecuador
+      </p>
 
-    <!-- 🔹 SECCIÓN: MISIÓN Y VISIÓN -->
-    <section class="seccion-estilo-2">
-        <div class="contenedor-mision-vision">
-            <div class="tarjeta-mv">
-                <h3>🎯 Misión</h3>
-                <p>Promover el bienestar integral de personas y comunidades en situación de vulnerabilidad, brindando apoyo, recursos y acompañamiento con nobleza y dedicación. Trabajamos para que cada persona reciba el cuidado, la atención y las oportunidades que merecen.</p>
-            </div>
-            <div class="tarjeta-mv">
-                <h3>🔭 Visión</h3>
-                <p>Ser una institución reconocida por su labor humanitaria y su entrega desinteresada. Aspiramos a construir una sociedad donde cada ser humano sea valorado y protegido, y donde la solidaridad y la compasión sean el motor que nos une.</p>
-            </div>
-        </div>
-    </section>
+      <h1 class="portada__titulo" data-split>Cuidamos de quienes más nos necesitan</h1>
 
-    <!-- 🔹 SECCIÓN: PROGRAMAS -->
-    <section id="programas" class="seccion-estilo-1">
-        <h2 class="titulo-centrado">Nuestros Programas y Servicios</h2>
-        <div class="contenedor-programas">
-            <div class="tarjeta-programa">
-                <img src="salud.jpeg" alt="Salud y Bienestar">
-                <h3>🩺 Salud y Bienestar</h3>
-                <p>Jornadas de atención médica, prevención y promoción de la salud en zonas de difícil acceso.</p>
-            </div>
-            <div class="tarjeta-programa">
-                <img src="servicio.jpeg" alt="Ayuda Humanitaria">
-                <h3>🤝 Ayuda Humanitaria</h3>
-                <p>Asistencia directa a familias: alimentos, ropa, abrigo y elementos esenciales.</p>
-            </div>
-            <div class="tarjeta-programa">
-                <img src="educacion.jpeg" alt="Educación y Formación">
-                <h3>📚 Educación y Apoyo Comunitario</h3>
-                <p>Charlas, talleres de formación y acompañamiento a familias y comunidades.</p>
-            </div>
-            <div class="tarjeta-programa">
-                <div class="icono-programa">💛</div>
-                <h3>Voluntariado</h3>
-                <p>Súmate con tu tiempo y talento. Cada gesto se convierte en esperanza.</p>
-            </div>
-        </div>
-    </section>
+      <p class="portada__entrada" data-hero="2">
+        Con tu nobleza y voluntad acompañamos a personas, familias y comunidades
+        en situación de vulnerabilidad. Cada gesto se convierte en esperanza.
+      </p>
 
-    <!-- 🔹 SECCIÓN: VALORES -->
-    <section id="valores" class="seccion-estilo-2">
-        <h2 class="titulo-centrado">Nuestros Valores</h2>
-        <div class="contenedor-valores">
-            <div class="valor-item">
-                <h3>Nobleza</h3>
-                <p>Actuamos con rectitud y bondad</p>
-            </div>
-            <div class="valor-item">
-                <h3>Compromiso</h3>
-                <p>Constante en nuestra labor</p>
-            </div>
-            <div class="valor-item">
-                <h3>Solidaridad</h3>
-                <p>Compartimos las cargas de otros</p>
-            </div>
-            <div class="valor-item">
-                <h3>Transparencia</h3>
-                <p>Honestidad en cada acción</p>
-            </div>
-        </div>
-    </section>
+      <div class="portada__acciones" data-hero="3">
+        <a href="nosotros.html" class="boton boton--solido" data-iman>Conoce nuestra labor</a>
+        <a href="contacto.html" class="boton boton--linea" data-iman>Quiero ayudar</a>
+      </div>
+    </div>
 
-    <!-- 🔹 SECCIÓN: CONTACTO -->
-    <section id="contacto" class="seccion-estilo-1">
-        <h2 class="titulo-centrado">Contáctanos</h2>
-        <div class="contenedor-contacto">
-            <div class="info-contacto">
-                <p><strong>📍 Dirección:</strong> Quito, Ecuador</p>
-                <p><strong>📞 Teléfono:</strong> </p>
-                <p><strong>✉️ Correo:</strong> </p>
-                <p><strong>🕐 Horario:</strong></p>
-            </div>
-            <div class="mensaje-contacto">
-                <p>¡Únete con nobleza y voluntad a nuestra causa! Tu apoyo hace la diferencia.</p>
-             </div>
+    <figure class="portada__retrato" data-hero-img>
+      <picture>
+        <source srcset="assets/images/salud.webp" type="image/webp">
+        <img src="assets/images/salud.jpeg" alt="Profesional de la salud atendiendo a una niña durante una jornada médica de la fundación" width="900" height="1200" fetchpriority="high">
+      </picture>
+    </figure>
+
+    <p class="portada__scroll" aria-hidden="true" data-hero="4">Desplázate</p>
+  </section>
+
+  <!-- ═══════════ CITA ═══════════ -->
+  <section class="cita">
+    <blockquote class="cita__texto" data-split-cita>
+      Toda nuestra humanidad depende de reconocer nuestra humanidad en los demás.
+    </blockquote>
+  </section>
+
+  <!-- ═══════════ NOSOTROS ═══════════ -->
+  <section id="nosotros" class="seccion nosotros">
+    <div class="seccion__cabeza" data-revelar>
+      <p class="seccion__numero">01</p>
+      <h2 class="seccion__titulo">¿Quiénes somos?</h2>
+    </div>
+
+    <div class="nosotros__cuerpo">
+      <div class="nosotros__texto" data-revelar-grupo>
+        <p class="parrafo-guia" data-revelar>
+          La <strong>Fundación Sarita Moya</strong> nació en Quito, Ecuador, con el firme
+          propósito de servir a quienes más lo necesitan.
+        </p>
+        <p data-revelar>
+          Guiados por valores de nobleza, solidaridad y compromiso social, trabajamos día a día
+          para mejorar la calidad de vida de personas, familias y comunidades en situación de
+          vulnerabilidad.
+        </p>
+        <p data-revelar>
+          Inspirados en el espíritu de ayuda y amor al prójimo, demostramos que cuando nos unimos
+          con voluntad y corazón, podemos transformar realidades.
+        </p>
+      </div>
+
+      <figure class="nosotros__imagen" data-revelar>
+        <picture>
+          <source srcset="assets/images/voluntariado.webp" type="image/webp">
+          <img src="assets/images/Voluntariado.jpeg" alt="Equipo de voluntarios de la Fundación Sarita Moya" width="900" height="506" loading="lazy">
+        </picture>
+      </figure>
+    </div>
+
+    <div class="mv" data-revelar-grupo>
+      <article class="mv__bloque" data-revelar>
+        <svg class="icono" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"></circle>
+          <circle cx="12" cy="12" r="4.5"></circle>
+          <circle cx="12" cy="12" r="0.6" fill="currentColor" stroke="none"></circle>
+        </svg>
+        <h3>Misión</h3>
+        <p>Promover el bienestar integral de personas y comunidades en situación de vulnerabilidad,
+        brindando apoyo, recursos y acompañamiento con nobleza y dedicación. Trabajamos para que cada
+        persona reciba el cuidado, la atención y las oportunidades que merece.</p>
+      </article>
+
+      <article class="mv__bloque" data-revelar>
+        <svg class="icono" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M2 12s3.8-6 10-6 10 6 10 6-3.8 6-10 6-10-6-10-6Z"></path>
+          <circle cx="12" cy="10" r="3"></circle>
+        </svg>
+        <h3>Visión</h3>
+        <p>Ser una institución reconocida por su labor humanitaria y su entrega desinteresada.
+        Aspiramos a construir una sociedad donde cada ser humano sea valorado y protegido, y donde
+        la solidaridad y la compasión sean el motor que nos une.</p>
+      </article>
+    </div>
+
+    <div style="margin-top: var(--e5); text-align: center;" data-revelar>
+      <a href="nosotros.html" class="boton boton--linea" data-iman>Conoce más sobre nuestra historia y equipo →</a>
+    </div>
+  </section>
+
+  <!-- ═══════════ PROGRAMAS ═══════════ -->
+  <section id="programas" class="seccion programas">
+    <div class="seccion__cabeza" data-revelar>
+      <p class="seccion__numero">02</p>
+      <h2 class="seccion__titulo">Programas y servicios</h2>
+    </div>
+
+    <div class="programas__rejilla" data-revelar-grupo>
+      <article class="programa" data-revelar>
+        <div class="programa__foto">
+          <picture>
+            <source srcset="assets/images/salud.webp" type="image/webp">
+            <img src="assets/images/salud.jpeg" alt="Jornada de atención médica" width="900" height="1200" loading="lazy">
+          </picture>
         </div>
-    </section>
+        <div class="programa__cuerpo">
+          <h3>Salud y bienestar</h3>
+          <p>Jornadas de atención médica, prevención y promoción de la salud en zonas de difícil acceso.</p>
+        </div>
+      </article>
+
+      <article class="programa" data-revelar>
+        <div class="programa__foto">
+          <picture>
+            <source srcset="assets/images/servicio.webp" type="image/webp">
+            <img src="assets/images/servicio.jpeg" alt="Entrega de ayuda humanitaria a familias" width="900" height="606" loading="lazy">
+          </picture>
+        </div>
+        <div class="programa__cuerpo">
+          <h3>Ayuda humanitaria</h3>
+          <p>Asistencia directa a familias: alimentos, ropa, abrigo y elementos esenciales.</p>
+        </div>
+      </article>
+
+      <article class="programa" data-revelar>
+        <div class="programa__foto">
+          <picture>
+            <source srcset="assets/images/educacion.webp" type="image/webp">
+            <img src="assets/images/educacion.jpeg" alt="Taller de formación comunitaria" width="700" height="1246" loading="lazy">
+          </picture>
+        </div>
+        <div class="programa__cuerpo">
+          <h3>Educación y apoyo comunitario</h3>
+          <p>Charlas, talleres de formación y acompañamiento a familias y comunidades.</p>
+        </div>
+      </article>
+
+      <article class="programa" data-revelar>
+        <div class="programa__foto">
+          <picture>
+            <source srcset="assets/images/voluntariado.webp" type="image/webp">
+            <img src="assets/images/Voluntariado.jpeg" alt="Grupo de voluntarios de la fundación" width="900" height="506" loading="lazy">
+          </picture>
+        </div>
+        <div class="programa__cuerpo">
+          <h3>Voluntariado</h3>
+          <p>Súmate con tu tiempo y talento. Cada gesto se convierte en esperanza.</p>
+        </div>
+      </article>
+    </div>
+
+    <div style="margin-top: var(--e5); text-align: center;" data-revelar>
+      <a href="programas.html" class="boton boton--linea" data-iman>Ver programas en detalle y testimonios →</a>
+    </div>
+  </section>
+
+  <!-- ═══════════ VALORES ═══════════ -->
+  <section id="valores" class="seccion valores">
+    <div class="seccion__cabeza" data-revelar>
+      <p class="seccion__numero">03</p>
+      <h2 class="seccion__titulo">Nuestros valores</h2>
+    </div>
+
+    <ol class="valores__lista" data-revelar-grupo>
+      <li class="valor" data-revelar>
+        <span class="valor__indice">01</span>
+        <h3 class="valor__nombre">Nobleza</h3>
+        <p class="valor__texto">Actuamos con rectitud y bondad.</p>
+        <span class="valor__regla" data-regla></span>
+      </li>
+      <li class="valor" data-revelar>
+        <span class="valor__indice">02</span>
+        <h3 class="valor__nombre">Compromiso</h3>
+        <p class="valor__texto">Constancia en nuestra labor.</p>
+        <span class="valor__regla" data-regla></span>
+      </li>
+      <li class="valor" data-revelar>
+        <span class="valor__indice">03</span>
+        <h3 class="valor__nombre">Solidaridad</h3>
+        <p class="valor__texto">Compartimos las cargas de otros.</p>
+        <span class="valor__regla" data-regla></span>
+      </li>
+      <li class="valor" data-revelar>
+        <span class="valor__indice">04</span>
+        <h3 class="valor__nombre">Transparencia</h3>
+        <p class="valor__texto">Honestidad en cada acción.</p>
+        <span class="valor__regla" data-regla></span>
+      </li>
+    </ol>
+
+    <div style="margin-top: var(--e5); text-align: center;" data-revelar>
+      <a href="valores.html" class="boton boton--linea" data-iman>Explorar nuestro manifiesto y código ético →</a>
+    </div>
+  </section>
+
+  <!-- ═══════════ CONTACTO ═══════════ -->
+  <section id="contacto" class="seccion contacto">
+    <div class="contacto__panel">
+      <div class="contacto__llamado" data-revelar-grupo>
+        <p class="seccion__numero" data-revelar>04</p>
+        <h2 class="contacto__titulo" data-revelar>Únete con nobleza<br>y voluntad</h2>
+        <p class="contacto__entrada" data-revelar>
+          Tu apoyo hace la diferencia. Escríbenos para sumarte como voluntario o
+          para coordinar una donación.
+        </p>
+        <div class="contacto__acciones" data-revelar>
+          <a href="contacto.html"
+             class="boton boton--claro"
+             data-iman>Ir al formulario de voluntariado</a>
+          <a href="https://wa.me/593987654321?text=Hola%2C%20quiero%20colaborar%20con%20la%20Fundaci%C3%B3n%20Sarita%20Moya"
+             target="_blank"
+             rel="noopener"
+             class="boton boton--fantasma"
+             data-iman>Escribir por WhatsApp</a>
+        </div>
+      </div>
+
+      <dl class="contacto__datos" data-revelar-grupo>
+        <div class="dato" data-revelar>
+          <dt>Dirección</dt>
+          <dd>Quito, Ecuador</dd>
+        </div>
+        <div class="dato" data-revelar>
+          <dt>Teléfono</dt>
+          <dd class="dato--pendiente">[AGREGAR TELÉFONO]</dd>
+        </div>
+        <div class="dato" data-revelar>
+          <dt>Correo</dt>
+          <dd class="dato--pendiente">[AGREGAR CORREO]</dd>
+        </div>
+        <div class="dato" data-revelar>
+          <dt>Horario</dt>
+          <dd class="dato--pendiente">[AGREGAR HORARIO]</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
 
 </main>
 
-<!-- 🔹 PIE DE PÁGINA -->
-<footer class="pie-pagina">
-    <p>&copy; Creado por Estudiantes de Desarrollo de Software Segundo Semestre ISPET Online</p>
-    <p class="frase-pie">"Con tu nobleza y voluntad cuidamos de quienes más nos necesitan."</p>
+<!-- ═══════════ PIE ═══════════ -->
+<footer class="pie">
+  <div class="pie__inner">
+    <p class="pie__frase">«Con tu nobleza y voluntad cuidamos de quienes más nos necesitan.»</p>
+    <p class="pie__credito">
+      © <span data-anio>2026</span> Fundación Sarita Moya · Quito, Ecuador ·
+      <a href="nosotros.html">Nosotros</a> ·
+      <a href="programas.html">Programas</a> ·
+      <a href="valores.html">Valores</a> ·
+      <a href="transparencia.html">Transparencia</a> ·
+      <a href="contacto.html">Contacto</a><br>
+      Sitio creado por estudiantes de Desarrollo de Software — Segundo Semestre, ISTPET (Instituto Superior Tecnológico Mayor Pedro Traversari).
+    </p>
+  </div>
 </footer>
 
+<script src="assets/js/main.js" defer></script>
+<script type="module" src="assets/js/animations.js"></script>
 </body>
 </html>
