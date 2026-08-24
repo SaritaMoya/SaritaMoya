@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transparencia — Fundación Sarita Moya</title>
+<meta name="description" content="Documentos, datos legales y rendición de cuentas de la Fundación Sarita Moya, Quito (Ecuador).">
+<meta name="theme-color" content="#FFFFFF">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Transparencia — Fundación Sarita Moya">
+<meta property="og:description" content="Rendición de cuentas y documentos públicos de la Fundación Sarita Moya.">
+<meta property="og:image" content="assets/images/SaritaMoya.jpeg">
+<meta property="og:locale" content="es_EC">
+
+<link rel="icon" type="image/webp" href="assets/images/logo.webp">
+<link rel="icon" type="image/jpeg" href="assets/images/logo.jpeg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Public+Sans:wght@400;500;600;700&display=swap">
+
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/animejs@4.5.0/+esm">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script>
+/* Los bloques solo se ocultan si la animación va a poder ejecutarse: con módulos
+   ES disponibles, fuera de file:// y sin preferencia de movimiento reducido. */
+(function () {
+  var raiz = document.documentElement;
+  raiz.classList.remove('no-js');
+  if (location.protocol === 'file:' || !('noModule' in HTMLScriptElement.prototype)) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  raiz.classList.add('animar');
+  setTimeout(function () {
+    if (!raiz.dataset.animando) raiz.classList.remove('animar');
+  }, 3000);
+})();
+</script>
+</head>
+<body>
+
+<a class="salto-contenido" href="#contenido">Saltar al contenido</a>
+
+<!-- ═══════════ NAVEGACIÓN ═══════════ -->
+<header class="nav nav--solida" data-nav>
+  <div class="nav__inner">
+    <a href="index.html" class="nav__marca">
+      <picture>
+        <source srcset="assets/images/logo.webp" type="image/webp">
+        <img src="assets/images/logo.jpeg" alt="Logo Fundación Sarita Moya" width="44" height="44" class="nav__logo">
+      </picture>
+      <span class="nav__nombre">Fundación<br><em>Sarita Moya</em></span>
+    </a>
+
+    <nav class="nav__menu" id="menu-principal" aria-label="Navegación principal">
+      <ul class="nav__lista">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="programas.html">Programas</a></li>
+        <li><a href="valores.html">Valores</a></li>
+        <li><a href="transparencia.html" aria-current="page">Transparencia</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+      <a href="contacto.html" class="boton boton--solido nav__cta">Ser voluntario</a>
+    </nav>
+
+    <button class="nav__toggle" data-toggle aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+      <span class="nav__barra"></span>
+      <span class="nav__barra"></span>
+    </button>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <!-- ═══════════ ENCABEZADO ═══════════ -->
+  <section class="cabecera-interior">
+    <p class="epigrafe" data-hero="1">
+      <span class="epigrafe__linea" data-hero-rule></span>
+      Rendición de cuentas
+    </p>
+    <h1 class="cabecera-interior__titulo" data-split>Transparencia</h1>
+    <p class="cabecera-interior__entrada" data-hero="2">
+      Quien confía en nosotros tiene derecho a saber quiénes somos, de dónde viene
+      lo que recibimos y en qué se convierte. Aquí publicamos nuestros documentos
+      constitutivos y la rendición de cuentas de cada período.
+    </p>
+  </section>
+
+  <!-- ═══════════ DATOS LEGALES ═══════════ -->
+  <section id="datos-legales" class="seccion">
+    <div class="seccion__cabeza" data-revelar>
+      <p class="seccion__numero">01</p>
+      <h2 class="seccion__titulo">Datos legales</h2>
+    </div>
+
+    <!-- ▸ PENDIENTE: reemplazar cada [AGREGAR …] por el dato real de la fundación. -->
+    <dl class="ficha" data-revelar-grupo>
+      <div class="ficha__fila" data-revelar>
+        <dt>Razón social</dt>
+        <dd>Fundación Sarita Moya</dd>
+      </div>
+      <div class="ficha__fila" data-revelar>
+        <dt>RUC</dt>
+        <dd><span class="pendiente">[AGREGAR RUC]</span></dd>
+      </div>
+      <div class="ficha__fila" data-revelar>
+        <dt>Acuerdo ministerial</dt>
+        <dd><span class="pendiente">[AGREGAR NÚMERO Y FECHA DEL ACUERDO]</span></dd>
+      </div>
+      <div class="ficha__fila" data-revelar>
+        <dt>Fecha de constitución</dt>
+        <dd><span class="pendiente">[AGREGAR FECHA]</span></dd>
+      </div>
+      <div class="ficha__fila" data-revelar>
+        <dt>Representante legal</dt>
+        <dd><span class="pendiente">[AGREGAR NOMBRE COMPLETO]</span></dd>
+      </div>
+      <div class="ficha__fila" data-revelar>
+        <dt>Domicilio</dt>
+        <dd>Quito, Ecuador — <span class="pendiente">[AGREGAR DIRECCIÓN EXACTA]</span></dd>
+      </div>
+      <div class="ficha__fila" data-revelar>
+        <dt>Correo institucional</dt>
+        <dd><span class="pendiente">[AGREGAR CORREO]</span></dd>
+      </div>
+    </dl>
+  </section>
+
+  <!-- ═══════════ DOCUMENTOS ═══════════ -->
+  <section id="documentos" class="seccion">
+    <div class="seccion__cabeza" data-revelar>
+      <p class="seccion__numero">02</p>
+      <h2 class="seccion__titulo">Documentos públicos</h2>
+    </div>
+
+    <p class="nota-seccion" data-revelar>
+      Los archivos van en la carpeta <code>assets/docs/</code>. Cada fila de abajo ya
+      está lista: al subir el PDF solo hay que quitarle la clase
+      <code>esta-pendiente</code> y activar el enlace comentado en el HTML.
+    </p>
+
+    <ul class="documentos" data-revelar-grupo>
+
+      <!-- ▸ DOCUMENTO PENDIENTE -->
+      <li class="documento esta-pendiente" data-revelar>
+        <svg class="documento__icono" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"></path>
+          <path d="M14 3v5h5"></path>
+        </svg>
+        <div class="documento__texto">
+          <h3>Informe anual de actividades</h3>
+          <p>Qué se hizo durante el año: jornadas, personas atendidas y comunidades alcanzadas.</p>
+        </div>
+        <span class="documento__accion documento__accion--pendiente">Pendiente de subir</span>
+        <!-- Al subir el PDF, borrar el <span> de arriba, quitar "esta-pendiente"
+             de este <li> y descomentar el enlace siguiente:
+        <a class="documento__accion" href="assets/docs/informe-anual-2025.pdf" download>
+          Descargar PDF <span class="documento__meta">2025 · 0,0 MB</span>
+        </a>
+        -->
+      </li>
+
+      <!-- ▸ DOCUMENTO PENDIENTE -->
+      <li class="documento esta-pendiente" data-revelar>
+        <svg class="documento__icono" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M4 20V10"></path><path d="M10 20V4"></path>
+          <path d="M16 20v-7"></path><path d="M2 20h20"></path>
+        </svg>
+        <div class="documento__texto">
+          <h3>Estado financiero</h3>
+          <p>Ingresos recibidos, egresos y saldo del ejercicio, firmados por contabilidad.</p>
+        </div>
+        <span class="documento__accion documento__accion--pendiente">Pendiente de subir</span>
+        <!--
+        <a class="documento__accion" href="assets/docs/estado-financiero-2025.pdf" download>
+          Descargar PDF <span class="documento__meta">2025 · 0,0 MB</span>
+        </a>
+        -->
+      </li>
+
+      <!-- ▸ DOCUMENTO PENDIENTE -->
+      <li class="documento esta-pendiente" data-revelar>
+        <svg class="documento__icono" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 3 4 6v6c0 4.4 3.2 8.2 8 9 4.8-.8 8-4.6 8-9V6l-8-3Z"></path>
+        </svg>
+        <div class="documento__texto">
+          <h3>Acta de constitución</h3>
+          <p>Documento que da origen legal a la fundación.</p>
+        </div>
+        <span class="documento__accion documento__accion--pendiente">Pendiente de subir</span>
+        <!--
+        <a class="documento__accion" href="assets/docs/acta-constitucion.pdf" download>
+          Descargar PDF <span class="documento__meta">0,0 MB</span>
+        </a>
+        -->
+      </li>
+
+      <!-- ▸ DOCUMENTO PENDIENTE -->
+      <li class="documento esta-pendiente" data-revelar>
+        <svg class="documento__icono" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M4 5h16"></path><path d="M4 10h16"></path>
+          <path d="M4 15h10"></path><path d="M4 20h10"></path>
+        </svg>
+        <div class="documento__texto">
+          <h3>Estatutos vigentes</h3>
+          <p>Reglas de funcionamiento, órganos de gobierno y objeto social.</p>
+        </div>
+        <span class="documento__accion documento__accion--pendiente">Pendiente de subir</span>
+        <!--
+        <a class="documento__accion" href="assets/docs/estatutos.pdf" download>
+          Descargar PDF <span class="documento__meta">0,0 MB</span>
+        </a>
+        -->
+      </li>
+
+      <!-- ▸ DOCUMENTO PENDIENTE -->
+      <li class="documento esta-pendiente" data-revelar>
+        <svg class="documento__icono" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="12" cy="9" r="5"></circle>
+          <path d="M8.5 13.5 7 21l5-2.5L17 21l-1.5-7.5"></path>
+        </svg>
+        <div class="documento__texto">
+          <h3>Acuerdo ministerial</h3>
+          <p>Personería jurídica otorgada por el ministerio correspondiente.</p>
+        </div>
+        <span class="documento__accion documento__accion--pendiente">Pendiente de subir</span>
+        <!--
+        <a class="documento__accion" href="assets/docs/acuerdo-ministerial.pdf" download>
+          Descargar PDF <span class="documento__meta">0,0 MB</span>
+        </a>
+        -->
+      </li>
+
+    </ul>
+  </section>
+
+  <!-- ═══════════ USO DE LOS RECURSOS ═══════════ -->
+  <section id="recursos" class="seccion">
+    <div class="seccion__cabeza" data-revelar>
+      <p class="seccion__numero">03</p>
+      <h2 class="seccion__titulo">En qué se usa lo que recibimos</h2>
+    </div>
+
+    <div class="recursos" data-revelar-grupo>
+      <div class="recursos__texto" data-revelar>
+        <p class="parrafo-guia">
+          Esta sección se completa con las cifras reales del último período,
+          tomadas del estado financiero publicado arriba.
+        </p>
+        <p>
+          Mientras no existan cifras auditadas, la página no muestra ningún número:
+          es preferible un espacio vacío y honesto a un dato inventado.
+        </p>
+      </div>
+
+      <!-- ▸ PENDIENTE: sustituir cada bloque por el destino y el porcentaje reales.
+           Si un período no tiene cifras, deja la sección tal como está. -->
+      <ul class="destinos" data-revelar>
+        <li class="destino">
+          <span class="destino__cifra pendiente">[%]</span>
+          <span class="destino__nombre">Salud y bienestar</span>
+        </li>
+        <li class="destino">
+          <span class="destino__cifra pendiente">[%]</span>
+          <span class="destino__nombre">Ayuda humanitaria</span>
+        </li>
+        <li class="destino">
+          <span class="destino__cifra pendiente">[%]</span>
+          <span class="destino__nombre">Educación y apoyo comunitario</span>
+        </li>
+        <li class="destino">
+          <span class="destino__cifra pendiente">[%]</span>
+          <span class="destino__nombre">Gastos administrativos</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═══════════ SOLICITAR INFORMACIÓN ═══════════ -->
+  <section id="solicitar" class="seccion contacto">
+    <div class="contacto__panel contacto__panel--simple">
+      <div class="contacto__llamado" data-revelar-grupo>
+        <p class="seccion__numero" data-revelar>04</p>
+        <h2 class="contacto__titulo" data-revelar>¿Necesitas otro documento?</h2>
+        <p class="contacto__entrada" data-revelar>
+          Si eres donante, aliado o entidad de control y requieres información que
+          no está publicada aquí, escríbenos y te la hacemos llegar.
+        </p>
+        <!-- ▸ PENDIENTE: el botón de WhatsApp se activa al escribir el número en
+             assets/js/main.js (variable WHATSAPP). El correo va aquí abajo. -->
+        <div class="contacto__acciones" data-revelar>
+          <a href="#solicitar"
+             class="boton boton--claro boton--pendiente"
+             aria-disabled="true"
+             data-whatsapp="Hola, necesito información de transparencia de la Fundación Sarita Moya."
+             data-texto-activo="Solicitar por WhatsApp"
+             data-iman>WhatsApp · falta el número</a>
+          <a href="mailto:[AGREGAR CORREO]?subject=Solicitud%20de%20informaci%C3%B3n" class="boton boton--fantasma" data-iman>Solicitar por correo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ═══════════ PIE ═══════════ -->
+<footer class="pie">
+  <div class="pie__inner">
+    <p class="pie__frase">«Con tu nobleza y voluntad cuidamos de quienes más nos necesitan.»</p>
+    <p class="pie__credito">
+      © <span data-anio>2026</span> Fundación Sarita Moya · Quito, Ecuador ·
+      <a href="index.html">Inicio</a> ·
+      <a href="nosotros.html">Nosotros</a> ·
+      <a href="programas.html">Programas</a> ·
+      <a href="valores.html">Valores</a> ·
+      <a href="contacto.html">Contacto</a><br>
+      Sitio creado por estudiantes de Desarrollo de Software — Segundo Semestre, ISTPET (Instituto Superior Tecnológico Mayor Pedro Traversari).
+    </p>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+<script type="module" src="assets/js/animations.js"></script>
+</body>
+</html>

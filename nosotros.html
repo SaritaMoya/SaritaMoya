@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nosotros — Fundación Sarita Moya</title>
+<meta name="description" content="Conoce la historia, misión, visión y equipo de la Fundación Sarita Moya en Quito, Ecuador. Una vida de nobleza y servicio comunitario.">
+<meta name="theme-color" content="#FFFFFF">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nosotros — Fundación Sarita Moya">
+<meta property="og:description" content="Conoce la historia, misión, visión y equipo de la Fundación Sarita Moya en Quito, Ecuador.">
+<meta property="og:image" content="assets/images/SaritaMoya.jpeg">
+<meta property="og:locale" content="es_EC">
+
+<link rel="icon" type="image/webp" href="assets/images/logo.webp">
+<link rel="icon" type="image/jpeg" href="assets/images/logo.jpeg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Public+Sans:wght@400;500;600;700&display=swap">
+
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/animejs@4.5.0/+esm">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script>
+/* Los bloques solo se ocultan si la animación va a poder ejecutarse */
+(function () {
+  var raiz = document.documentElement;
+  raiz.classList.remove('no-js');
+  if (location.protocol === 'file:' || !('noModule' in HTMLScriptElement.prototype)) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  raiz.classList.add('animar');
+  setTimeout(function () {
+    if (!raiz.dataset.animando) raiz.classList.remove('animar');
+  }, 3000);
+})();
+</script>
+</head>
+<body>
+
+<a class="salto-contenido" href="#contenido">Saltar al contenido</a>
+
+<!-- ═══════════ NAVEGACIÓN ═══════════ -->
+<header class="nav nav--solida" data-nav>
+  <div class="nav__inner">
+    <a href="index.html" class="nav__marca">
+      <picture>
+        <source srcset="assets/images/logo.webp" type="image/webp">
+        <img src="assets/images/logo.jpeg" alt="Logo Fundación Sarita Moya" width="44" height="44" class="nav__logo">
+      </picture>
+      <span class="nav__nombre">Fundación<br><em>Sarita Moya</em></span>
+    </a>
+
+    <nav class="nav__menu" id="menu-principal" aria-label="Navegación principal">
+      <ul class="nav__lista">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html" aria-current="page">Nosotros</a></li>
+        <li><a href="programas.html">Programas</a></li>
+        <li><a href="valores.html">Valores</a></li>
+        <li><a href="transparencia.html">Transparencia</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+      <a href="contacto.html" class="boton boton--solido nav__cta">Ser voluntario</a>
+    </nav>
+
+    <button class="nav__toggle" data-toggle aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+      <span class="nav__barra"></span>
+      <span class="nav__barra"></span>
+    </button>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <!-- ═══════════ ENCABEZADO ═══════════ -->
+  <section class="cabecera-interior">
+    <p class="epigrafe" data-hero="1">
+      <span class="epigrafe__linea" data-hero-rule></span>
+      Raíces y propósito · Quito, Ecuador
+    </p>
+    <h1 class="cabecera-interior__titulo" data-split>Una vida de nobleza y servicio</h1>
+    <p class="cabecera-interior__entrada" data-hero="2">
+      La Fundación Sarita Moya nace del profundo amor al prójimo y del compromiso
+      inquebrantable de acompañar a quienes enfrentan momentos de vulnerabilidad.
+      Honramos la memoria viva de nuestra inspiración a través de la acción directa y solidaria.
+    </p>
+  </section>
+
+  <!-- ═══════════ EL LEGADO ═══════════ -->
+  <section class="seccion">
+    <div class="seccion__cabeza" data-revelar>
+      <p class="seccion__numero">01</p>
+      <h2 class="seccion__titulo">El legado de Sarita Moya</h2>
+    </div>
+
+    <div class="legado__grid">
+      <figure class="legado__foto" data-revelar>
+        <picture>
+          <source srcset="assets/images/saritamoya.webp" type="image/webp">
+          <img src="assets/images/SaritaMoya.jpeg" alt="Retrato conmemorativo de Sarita Moya" width="720" height="476">
+        </picture>
+      </figure>
+
+      <div class="legado__texto" data-revelar-grupo>
+        <p class="parrafo-guia" data-revelar>
+          Sarita Moya dedicó su existencia a demostrar que la bondad y la empatía activa
+          tienen el poder de transformar vidas y devolver la esperanza.
+        </p>
+        <blockquote class="legado__cita" data-revelar>
+          «Donde existe una necesidad humana, debe florecer un acto de amor y nobleza.»
+        </blockquote>
+        <p data-revelar>
+          Su calidez, generosidad incondicional y preocupación por las familias más desfavorecidas
+          de Quito sembraron una semilla que hoy germina en cada una de nuestras jornadas médicas,
+          entregas de víveres y talleres comunitarios.
+        </p>
+        <p data-revelar>
+          La fundación no es solo una institución jurídica: es una familia extendida de personas
+          unidas por el mismo anhelo de servir con rectitud, alegría y entrega sin esperar nada a cambio.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ MISIÓN Y VISIÓN ═══════════ -->
+  <section class="seccion">
+    <div class="seccion__cabeza" data-revelar>
+      <p class="seccion__numero">02</p>
+      <h2 class="seccion__titulo">Nuestra misión y visión</h2>
+    </div>
+
+    <div class="mv" data-revelar-grupo>
+      <article class="mv__bloque" data-revelar>
+        <svg class="icono" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"></circle>
+          <circle cx="12" cy="12" r="4.5"></circle>
+          <circle cx="12" cy="12" r="0.6" fill="currentColor" stroke="none"></circle>
+        </svg>
+        <h3>Misión Institucional</h3>
+        <p>
+          Promover el bienestar integral de personas, familias y comunidades en situación de
+          vulnerabilidad en Quito y el Ecuador. Brindamos atención médica oportuna, apoyo humanitario,
+          educación y acompañamiento social con un enfoque de respeto absoluto a la dignidad humana.
+        </p>
+      </article>
+
+      <article class="mv__bloque" data-revelar>
+        <svg class="icono" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M2 12s3.8-6 10-6 10 6 10 6-3.8 6-10 6-10-6-10-6Z"></path>
+          <circle cx="12" cy="12" r="3"></circle>
+        </svg>
+        <h3>Visión Estratégica</h3>
+        <p>
+          Consolidarnos como una organización comunitaria referente a nivel nacional por su integridad,
+          cercanía humana y transparencia. Aspiramos a una sociedad donde la solidaridad activa cierre
+          brechas y donde cada ser humano cuente con oportunidades reales para florecer.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═══════════ PILARES ESTRATÉGICOS ═══════════ -->
+  <section class="seccion">
+    <div class="seccion__cabeza" data-revelar>
+      <p class="seccion__numero">03</p>
+      <h2 class="seccion__titulo">Pilares de nuestro trabajo</h2>
+    </div>
+
+    <div class="pilares-grid" data-revelar-grupo>
+      <article class="pilar-card" data-revelar>
+        <span class="pilar-card__num">PILAR 01</span>
+        <h3>Dignidad humana</h3>
+        <p>Cada persona es única e invaluable. Toda asistencia se entrega con afecto, confidencialidad y sin condicionamientos ideológicos.</p>
+      </article>
+
+      <article class="pilar-card" data-revelar>
+        <span class="pilar-card__num">PILAR 02</span>
+        <h3>Presencia en territorio</h3>
+        <p>Caminamos las calles y barrios periféricos donde la ayuda es más urgente, escuchando de primera mano las necesidades comunitarias.</p>
+      </article>
+
+      <article class="pilar-card" data-revelar>
+        <span class="pilar-card__num">PILAR 03</span>
+        <h3>Vinculación académica</h3>
+        <p>Articulamos esfuerzos con estudiantes y docentes universitarios para transferir conocimiento práctico y generar impacto sostenible.</p>
+      </article>
+
+      <article class="pilar-card" data-revelar>
+        <span class="pilar-card__num">PILAR 04</span>
+        <h3>Cuentas claras</h3>
+        <p>Rendición de cuentas permanente. Cada aporte donado llega íntegro a quienes verdaderamente lo necesitan con total trazabilidad.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═══════════ HITOS Y TRAYECTORIA ═══════════ -->
+  <section class="seccion">
+    <div class="seccion__cabeza" data-revelar>
+      <p class="seccion__numero">04</p>
+      <h2 class="seccion__titulo">Nuestra trayectoria</h2>
+    </div>
+
+    <div class="linea-tiempo" data-revelar-grupo>
+      <div class="hito" data-revelar>
+        <p class="hito__anio">Inicios</p>
+        <h3 class="hito__titulo">Primeros pasos de ayuda vecinal</h3>
+        <p class="hito__desc">Inspirados por Sarita Moya, se organizan las primeras entregas de canastas básicas y abrigo a familias vulnerables en Quito.</p>
+      </div>
+
+      <div class="hito" data-revelar>
+        <p class="hito__anio">Crecimiento</p>
+        <h3 class="hito__titulo">Nacimiento de las brigadas médicas</h3>
+        <p class="hito__desc">Incorporación de profesionales de la salud voluntarios para brindar consultas preventivas y medicación gratuita.</p>
+      </div>
+
+      <div class="hito" data-revelar>
+        <p class="hito__anio">Consolidación</p>
+        <h3 class="hito__titulo">Formalización jurídica y alianzas</h3>
+        <p class="hito__desc">Constitución legal de la Fundación Sarita Moya y convenios de vinculación académica con institutos y universidades.</p>
+      </div>
+
+      <div class="hito" data-revelar>
+        <p class="hito__anio">Presente y futuro</p>
+        <h3 class="hito__titulo">Expansión de programas y transparencia</h3>
+        <p class="hito__desc">Lanzamiento del portal digital accesible y fortalecimiento de talleres de oficios y apoyo escolar continuo.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ LLAMADO FINAL ═══════════ -->
+  <section class="seccion contacto">
+    <div class="contacto__panel">
+      <div class="contacto__llamado" data-revelar-grupo>
+        <p class="seccion__numero" data-revelar>05</p>
+        <h2 class="contacto__titulo" data-revelar>Súmate a nuestra causa</h2>
+        <p class="contacto__entrada" data-revelar>
+          Tu tiempo, talento o donación permiten que el legado de bondad de Sarita Moya
+          continúe llegando a los hogares que más lo necesitan.
+        </p>
+        <div class="contacto__acciones" data-revelar>
+          <a href="contacto.html" class="boton boton--claro" data-iman>Quiero ser voluntario</a>
+          <a href="programas.html" class="boton boton--fantasma" data-iman>Ver nuestros programas</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ═══════════ PIE ═══════════ -->
+<footer class="pie">
+  <div class="pie__inner">
+    <p class="pie__frase">«Con tu nobleza y voluntad cuidamos de quienes más nos necesitan.»</p>
+    <p class="pie__credito">
+      © <span data-anio>2026</span> Fundación Sarita Moya · Quito, Ecuador ·
+      <a href="index.html">Inicio</a> ·
+      <a href="nosotros.html">Nosotros</a> ·
+      <a href="programas.html">Programas</a> ·
+      <a href="valores.html">Valores</a> ·
+      <a href="transparencia.html">Transparencia</a> ·
+      <a href="contacto.html">Contacto</a><br>
+      Sitio creado por estudiantes de Desarrollo de Software — Segundo Semestre, ISTPET (Instituto Superior Tecnológico Mayor Pedro Traversari).
+    </p>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+<script type="module" src="assets/js/animations.js"></script>
+</body>
+</html>

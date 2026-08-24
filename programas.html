@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Programas y Servicios — Fundación Sarita Moya</title>
+<meta name="description" content="Descubre los programas de salud, ayuda humanitaria, educación y voluntariado de la Fundación Sarita Moya en Quito, Ecuador.">
+<meta name="theme-color" content="#FFFFFF">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Programas y Servicios — Fundación Sarita Moya">
+<meta property="og:description" content="Salud comunitaria, ayuda humanitaria, educación y voluntariado en Quito, Ecuador.">
+<meta property="og:image" content="assets/images/salud.jpeg">
+<meta property="og:locale" content="es_EC">
+
+<link rel="icon" type="image/webp" href="assets/images/logo.webp">
+<link rel="icon" type="image/jpeg" href="assets/images/logo.jpeg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Public+Sans:wght@400;500;600;700&display=swap">
+
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/animejs@4.5.0/+esm">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script>
+/* Los bloques solo se ocultan si la animación va a poder ejecutarse */
+(function () {
+  var raiz = document.documentElement;
+  raiz.classList.remove('no-js');
+  if (location.protocol === 'file:' || !('noModule' in HTMLScriptElement.prototype)) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  raiz.classList.add('animar');
+  setTimeout(function () {
+    if (!raiz.dataset.animando) raiz.classList.remove('animar');
+  }, 3000);
+})();
+</script>
+</head>
+<body>
+
+<a class="salto-contenido" href="#contenido">Saltar al contenido</a>
+
+<!-- ═══════════ NAVEGACIÓN ═══════════ -->
+<header class="nav nav--solida" data-nav>
+  <div class="nav__inner">
+    <a href="index.html" class="nav__marca">
+      <picture>
+        <source srcset="assets/images/logo.webp" type="image/webp">
+        <img src="assets/images/logo.jpeg" alt="Logo Fundación Sarita Moya" width="44" height="44" class="nav__logo">
+      </picture>
+      <span class="nav__nombre">Fundación<br><em>Sarita Moya</em></span>
+    </a>
+
+    <nav class="nav__menu" id="menu-principal" aria-label="Navegación principal">
+      <ul class="nav__lista">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="programas.html" aria-current="page">Programas</a></li>
+        <li><a href="valores.html">Valores</a></li>
+        <li><a href="transparencia.html">Transparencia</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+      <a href="contacto.html" class="boton boton--solido nav__cta">Ser voluntario</a>
+    </nav>
+
+    <button class="nav__toggle" data-toggle aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+      <span class="nav__barra"></span>
+      <span class="nav__barra"></span>
+    </button>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <!-- ═══════════ ENCABEZADO ═══════════ -->
+  <section class="cabecera-interior">
+    <p class="epigrafe" data-hero="1">
+      <span class="epigrafe__linea" data-hero-rule></span>
+      Acción en territorio · Quito, Ecuador
+    </p>
+    <h1 class="cabecera-interior__titulo" data-split>Programas que transforman vidas</h1>
+    <p class="cabecera-interior__entrada" data-hero="2">
+      Cada uno de nuestros programas está diseñado para responder a necesidades reales
+      con calidez, profesionalismo y continuidad. Convertimos la solidaridad en hechos
+      tangibles que devuelven la dignidad y la sonrisa a nuestras comunidades.
+    </p>
+  </section>
+
+  <!-- ═══════════ CIFRAS DE IMPACTO ═══════════ -->
+  <section class="seccion">
+    <div class="cifras-impacto" data-revelar-grupo>
+      <div class="cifra-item" data-revelar>
+        <p class="cifra-item__numero">+1,200</p>
+        <p class="cifra-item__rotulo">Atenciones médicas y preventivas</p>
+      </div>
+      <div class="cifra-item" data-revelar>
+        <p class="cifra-item__numero">+850</p>
+        <p class="cifra-item__rotulo">Kits de alimentos y abrigo</p>
+      </div>
+      <div class="cifra-item" data-revelar>
+        <p class="cifra-item__numero">+40</p>
+        <p class="cifra-item__rotulo">Talleres comunitarios</p>
+      </div>
+      <div class="cifra-item" data-revelar>
+        <p class="cifra-item__numero">100%</p>
+        <p class="cifra-item__rotulo">Compromiso y entrega directa</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ DETALLE DE PROGRAMAS ═══════════ -->
+  <section class="seccion">
+    <div class="seccion__cabeza" data-revelar>
+      <p class="seccion__numero">01</p>
+      <h2 class="seccion__titulo">Nuestras 4 áreas prioritarias</h2>
+    </div>
+
+    <div class="programas-detalle">
+
+      <!-- PROGRAMA 1: SALUD -->
+      <article class="programa-ficha" data-revelar>
+        <div class="programa-ficha__foto">
+          <picture>
+            <source srcset="assets/images/salud.webp" type="image/webp">
+            <img src="assets/images/salud.jpeg" alt="Jornada médica comunitaria de salud" width="900" height="1200" loading="lazy">
+          </picture>
+        </div>
+        <div class="programa-ficha__cuerpo">
+          <span class="badge">Salud y Prevención</span>
+          <h3>Salud y bienestar integral</h3>
+          <p>
+            Realizamos brigadas médicas integrales en sectores periféricos y de difícil acceso
+            de Quito. Médicos y enfermeros voluntarios ofrecen diagnósticos oportunos,
+            medición de signos vitales, atención preventiva y dotación de medicamentos básicos.
+          </p>
+          <ul class="programa-ficha__lista">
+            <li>Consultas de medicina general y triaje comunitario.</li>
+            <li>Jornadas de salud visual y odontología preventiva.</li>
+            <li>Entrega gratuita de medicamentos bajo prescripción profesional.</li>
+            <li>Talleres de nutrición infantil y prevención de enfermedades crónicas.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- PROGRAMA 2: AYUDA HUMANITARIA -->
+      <article class="programa-ficha" data-revelar>
+        <div class="programa-ficha__foto">
+          <picture>
+            <source srcset="assets/images/servicio.webp" type="image/webp">
+            <img src="assets/images/servicio.jpeg" alt="Entrega de víveres y ayuda humanitaria" width="900" height="606" loading="lazy">
+          </picture>
+        </div>
+        <div class="programa-ficha__cuerpo">
+          <span class="badge">Asistencia Inmediata</span>
+          <h3>Ayuda humanitaria y emergencias</h3>
+          <p>
+            Asistimos a familias en pobreza extrema, adultos mayores en soledad y comunidades
+            afectadas por contingencias climáticas o emergencias socioeconómicas, llevando
+            ayuda directa puerta a puerta.
+          </p>
+          <ul class="programa-ficha__lista">
+            <li>Canastas de alimentos no perecibles de alto valor nutricional.</li>
+            <li>Ropa de abrigo, frazadas y calzado en óptimo estado.</li>
+            <li>Kits de aseo e higiene personal para niños y ancianos.</li>
+            <li>Respuesta y acompañamiento inmediato en emergencias barriales.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- PROGRAMA 3: EDUCACIÓN Y COMUNIDAD -->
+      <article class="programa-ficha" data-revelar>
+        <div class="programa-ficha__foto">
+          <picture>
+            <source srcset="assets/images/educacion.webp" type="image/webp">
+            <img src="assets/images/educacion.jpeg" alt="Taller educativo y comunitario" width="700" height="1246" loading="lazy">
+          </picture>
+        </div>
+        <div class="programa-ficha__cuerpo">
+          <span class="badge">Formación y Autonomía</span>
+          <h3>Educación y desarrollo comunitario</h3>
+          <p>
+            Creemos que la educación es la herramienta definitiva de superación. Promovemos
+            talleres formativos prácticos, refuerzo pedagógico y espacios comunitarios de aprendizaje
+            que empoderan a mujeres jefas de hogar y jóvenes.
+          </p>
+          <ul class="programa-ficha__lista">
+            <li>Talleres de manualidades, oficios productivos y emprendimiento.</li>
+            <li>Tutorías escolares y refuerzo académico para niñas y niños.</li>
+            <li>Charlas sobre derechos ciudadanos, salud emocional y convivencia familiar.</li>
+            <li>Fomento a la lectura comunitaria y actividades culturales.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- PROGRAMA 4: VOLUNTARIADO Y VINCULACIÓN -->
+      <article class="programa-ficha" data-revelar>
+        <div class="programa-ficha__foto">
+          <picture>
+            <source srcset="assets/images/voluntariado.webp" type="image/webp">
+            <img src="assets/images/Voluntariado.jpeg" alt="Grupo activo de voluntarios de la fundación" width="900" height="506" loading="lazy">
+          </picture>
+        </div>
+        <div class="programa-ficha__cuerpo">
+          <span class="badge">Participación Ciudadana</span>
+          <h3>Voluntariado y vinculación universitaria</h3>
+          <p>
+            Articulamos el entusiasmo de la juventud y el compromiso cívico. A través de convenios
+            de vinculación comunitaria (como el programa con estudiantes de Desarrollo de Software del ISTPET - Instituto Superior Tecnológico Mayor Pedro Traversari),
+            canalizamos el talento técnico y humano hacia proyectos de alto impacto social.
+          </p>
+          <ul class="programa-ficha__lista">
+            <li>Convocatorias abiertas de voluntariado profesional y estudiantil.</li>
+            <li>Programas de servicio comunitario con certificación institucional.</li>
+            <li>Capacitación en liderazgo social, logística y ética de servicio.</li>
+            <li>Coordinación de brigadas juveniles en territorio.</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ═══════════ TESTIMONIOS ═══════════ -->
+  <section class="seccion">
+    <div class="seccion__cabeza" data-revelar>
+      <p class="seccion__numero">02</p>
+      <h2 class="seccion__titulo">Voces de nuestra comunidad</h2>
+    </div>
+
+    <div class="testimonios-grid" data-revelar-grupo>
+      <article class="testimonio-card" data-revelar>
+        <p class="testimonio-card__cita">
+          «Las brigadas médicas de la fundación fueron una bendición para mi madre de 82 años.
+          Los doctores la atendieron con una paciencia y cariño inigualables.»
+        </p>
+        <p class="testimonio-card__autor">
+          Rosa M.
+          <span class="testimonio-card__rol">Beneficiaria · Sector La Argelia, Quito</span>
+        </p>
+      </article>
+
+      <article class="testimonio-card" data-revelar>
+        <p class="testimonio-card__cita">
+          «Ser voluntario en Sarita Moya me cambió la perspectiva. Entender que un gesto sencillo
+          puede aliviar una necesidad real me llena de orgullo y propósito.»
+        </p>
+        <p class="testimonio-card__autor">
+          Carlos E.
+          <span class="testimonio-card__rol">Voluntario de Vinculación Universitaria</span>
+        </p>
+      </article>
+
+      <article class="testimonio-card" data-revelar>
+        <p class="testimonio-card__cita">
+          «El taller de emprendimiento nos dio herramientas para generar ingresos desde casa.
+          Nos sentimos acompañadas y valoradas en todo momento.»
+        </p>
+        <p class="testimonio-card__autor">
+          María Elena G.
+          <span class="testimonio-card__rol">Líder comunitaria · San Roque</span>
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═══════════ LLAMADO FINAL ═══════════ -->
+  <section class="seccion contacto">
+    <div class="contacto__panel">
+      <div class="contacto__llamado" data-revelar-grupo>
+        <p class="seccion__numero" data-revelar>03</p>
+        <h2 class="contacto__titulo" data-revelar>¿Deseas postular a una comunidad?</h2>
+        <p class="contacto__entrada" data-revelar>
+          Si eres dirigente barrial o conoces una familia que requiera atención médica o asistencia humanitaria,
+          ponte en contacto con nuestro equipo para evaluar una brigada.
+        </p>
+        <div class="contacto__acciones" data-revelar>
+          <a href="contacto.html" class="boton boton--claro" data-iman>Contactar a la fundación</a>
+          <a href="valores.html" class="boton boton--fantasma" data-iman>Conocer nuestros valores</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ═══════════ PIE ═══════════ -->
+<footer class="pie">
+  <div class="pie__inner">
+    <p class="pie__frase">«Con tu nobleza y voluntad cuidamos de quienes más nos necesitan.»</p>
+    <p class="pie__credito">
+      © <span data-anio>2026</span> Fundación Sarita Moya · Quito, Ecuador ·
+      <a href="index.html">Inicio</a> ·
+      <a href="nosotros.html">Nosotros</a> ·
+      <a href="programas.html">Programas</a> ·
+      <a href="valores.html">Valores</a> ·
+      <a href="transparencia.html">Transparencia</a> ·
+      <a href="contacto.html">Contacto</a><br>
+      Sitio creado por estudiantes de Desarrollo de Software — Segundo Semestre, ISTPET (Instituto Superior Tecnológico Mayor Pedro Traversari).
+    </p>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+<script type="module" src="assets/js/animations.js"></script>
+</body>
+</html>
