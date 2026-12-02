@@ -208,7 +208,7 @@ async function arrancar() {
   }
 
   /* ── 7. Tarjetas de programa e interactivas ─────────────────────────── */
-  document.querySelectorAll('.programa, .pilar-card, .testimonio-card, .valor-detalle').forEach((tarjeta) => {
+  document.querySelectorAll('.programa, .pilar-card, .testimonio-card, .valor-detalle, .alianza-card').forEach((tarjeta) => {
     tarjeta.addEventListener('pointerenter', () => {
       animate(tarjeta, { y: -6, duration: 400, ease: 'out(3)' });
     });
@@ -223,8 +223,8 @@ async function arrancar() {
     const enlaces = panel.querySelectorAll('a');
 
     document.addEventListener('menu:cambio', (e) => {
-      // Si estamos en pantalla de escritorio (>900px), jamás animar ni ocultar el menú
-      if (!window.matchMedia('(max-width: 900px)').matches) {
+      // Si estamos en pantalla de escritorio (>1020px), jamás animar ni ocultar el menú
+      if (!window.matchMedia('(max-width: 1020px)').matches) {
         panel.style.opacity = '';
         panel.style.transform = '';
         enlaces.forEach((a) => { a.style.opacity = ''; a.style.transform = ''; });
@@ -259,7 +259,7 @@ async function arrancar() {
       }
     });
 
-    window.matchMedia('(min-width: 901px)').addEventListener('change', (e) => {
+    window.matchMedia('(min-width: 1021px)').addEventListener('change', (e) => {
       if (e.matches) {
         panel.style.opacity = '';
         panel.style.transform = '';

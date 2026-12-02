@@ -151,6 +151,7 @@
         <li><a href="nosotros.html">Nosotros</a></li>
         <li><a href="programas.html">Programas</a></li>
         <li><a href="valores.html">Valores</a></li>
+        <li><a href="alianzas.html">Alianzas</a></li>
         <li><a href="transparencia.html">Transparencia</a></li>
         <li><a href="contacto.html">Contacto</a></li>
       </ul>
@@ -370,12 +371,134 @@
       <a href="valores.html" class="boton boton--linea" data-iman>Explorar nuestro manifiesto y código ético →</a>
     </div>
   </section>
+<!-- ═══════════ GALERÍA DE FOTOGRAFÍAS (REDES SOCIALES) ═══════════ -->
+  <section id="galeria" class="seccion galeria">
+    <div class="seccion__cabeza" data-revelar>
+      <p class="seccion__numero">04</p>
+      <h2 class="seccion__titulo">Galería en comunidad</h2>
+    </div>
 
+    <div class="galeria__cabecera" data-revelar>
+      <p class="parrafo-guia">
+        Momentos reales compartidos en nuestras redes sociales: brigadas médicas,
+        entregas solidarias y jornadas junto a las familias de Quito.
+      </p>
+
+      <!-- Filtros UX por categoría -->
+      <div class="galeria__filtros" role="tablist" aria-label="Filtrar fotografías por categoría">
+        <button type="button" class="filtro-btn esta-activo" data-filtro="todas" aria-selected="true">Todas</button>
+        <button type="button" class="filtro-btn" data-filtro="salud" aria-selected="false">Salud</button>
+        <button type="button" class="filtro-btn" data-filtro="humanitaria" aria-selected="false">Ayuda humanitaria</button>
+        <button type="button" class="filtro-btn" data-filtro="educacion" aria-selected="false">Educación</button>
+        <button type="button" class="filtro-btn" data-filtro="voluntariado" aria-selected="false">Voluntariado</button>
+      </div>
+    </div>
+
+    <!-- Coloca todas tus fotos descargadas en assets/images/galeria/
+         y duplica bloques <figure class="galeria__item"> según la cantidad de fotos que tengas -->
+   <div class="galeria__carrusel" data-revelar>
+      <button type="button" class="carrusel__btn carrusel__btn--prev" id="galeriaPrev" aria-label="Fotografía anterior">&#8249;</button>
+
+      <<div class="galeria__grid" id="galeriaPista" data-revelar-grupo>
+
+        <!-- 1. Salud (foto principal de brigada médica en assets/images/) -->
+        <figure class="galeria__item" data-revelar data-galeria-item data-categoria="salud" data-caption="Jornada de atención médica preventiva y cuidado integral en Quito.">
+          <img src="assets/images/salud.webp" alt="Atención médica infantil en jornada comunitaria" width="800" height="600" loading="lazy">
+          <figcaption class="galeria__pie">
+            <span class="galeria__tag">Salud</span>
+            <p>Jornada de atención médica preventiva y cuidado integral.</p>
+          </figcaption>
+        </figure>
+
+        <!-- 2. Capacitación de vinculación con la sociedad (ISTPET) -->
+        <figure class="galeria__item" data-revelar data-galeria-item data-categoria="educacion" data-caption="Capacitación comunitaria de vinculación con la sociedad impartida por estudiantes y docentes del ISTPET.">
+          <img src="assets/images/galeria/671977993_1512833307519860_169404694372889322_n.webp" alt="Capacitación de vinculación con la sociedad ISTPET" width="800" height="600" loading="lazy">
+          <figcaption class="galeria__pie">
+            <span class="galeria__tag">Educación</span>
+            <p>Capacitación de vinculación con la sociedad del ISTPET.</p>
+          </figcaption>
+        </figure>
+
+        <!-- 3. Ayuda humanitaria (entrega de víveres en assets/images/) -->
+        <figure class="galeria__item" data-revelar data-galeria-item data-categoria="humanitaria" data-caption="Entrega solidaria de canastas de alimentos y apoyo directo a familias vulnerables.">
+          <img src="assets/images/servicio.webp" alt="Entrega de kits de alimentos a familias" width="800" height="600" loading="lazy">
+          <figcaption class="galeria__pie">
+            <span class="galeria__tag">Ayuda humanitaria</span>
+            <p>Entrega solidaria de canastas de alimentos a familias.</p>
+          </figcaption>
+        </figure>
+
+        <!-- 4. Evento comunitario y recreación infantil (ISTPET) -->
+        <figure class="galeria__item" data-revelar data-galeria-item data-categoria="educacion" data-caption="Encuentro recreativo y promoción de derechos infantiles junto a docentes y voluntarios del ISTPET.">
+          <img src="assets/images/galeria/738809565_1371277111858209_2576960930687907068_n.webp" alt="Encuentro comunitario e infantil junto al ISTPET" width="800" height="600" loading="lazy">
+          <figcaption class="galeria__pie">
+            <span class="galeria__tag">Educación</span>
+            <p>Encuentro recreativo y promoción de derechos infantiles.</p>
+          </figcaption>
+        </figure>
+
+        <!-- 5. Talleres formativos (assets/images/educacion.webp) -->
+        <figure class="galeria__item" data-revelar data-galeria-item data-categoria="educacion" data-caption="Talleres de formación y acompañamiento comunitario en Quito.">
+          <img src="assets/images/educacion.webp" alt="Taller de formación comunitaria" width="800" height="600" loading="lazy">
+          <figcaption class="galeria__pie">
+            <span class="galeria__tag">Educación</span>
+            <p>Talleres de formación y acompañamiento comunitario.</p>
+          </figcaption>
+        </figure>
+
+        <!-- 6. Equipo de docentes y voluntarias en jornada infantil -->
+        <figure class="galeria__item" data-revelar data-galeria-item data-categoria="voluntariado" data-caption="Equipo de docentes y voluntarias en jornada solidaria y recreativa con la niñez.">
+          <img src="assets/images/galeria/737875400_1371277451858175_6383216978757328254_n.webp" alt="Docentes y voluntarias en jornada solidaria" width="800" height="600" loading="lazy">
+          <figcaption class="galeria__pie">
+            <span class="galeria__tag">Voluntariado</span>
+            <p>Docentes y voluntarias en jornada solidaria con la niñez.</p>
+          </figcaption>
+        </figure>
+
+        <!-- 7. Equipo de voluntarios (assets/images/voluntariado.webp) -->
+        <figure class="galeria__item" data-revelar data-galeria-item data-categoria="voluntariado" data-caption="Voluntarios de la Fundación Sarita Moya comprometidos con el servicio en territorio.">
+          <img src="assets/images/voluntariado.webp" alt="Equipo de voluntarios Fundación Sarita Moya" width="800" height="600" loading="lazy">
+          <figcaption class="galeria__pie">
+            <span class="galeria__tag">Voluntariado</span>
+            <p>Equipo de voluntarios comprometidos con el servicio social.</p>
+          </figcaption>
+        </figure>
+
+        <!-- 8. Vinculación institucional y reconocimiento académico ISTPET -->
+        <figure class="galeria__item" data-revelar data-galeria-item data-categoria="voluntariado" data-caption="Acto institucional de vinculación con la sociedad y reconocimiento académico en el ISTPET.">
+          <img src="assets/images/galeria/802989896_1427516022900984_8393058488641181566_n.webp" alt="Acto institucional de vinculación con el ISTPET" width="800" height="600" loading="lazy">
+          <figcaption class="galeria__pie">
+            <span class="galeria__tag">Voluntariado</span>
+            <p>Acto institucional de vinculación académica con el ISTPET.</p>
+          </figcaption>
+        </figure>
+
+      </div>
+
+      <button type="button" class="carrusel__btn carrusel__btn--next" id="galeriaNext" aria-label="Fotografía siguiente">&#8250;</button>
+    </div>
+
+    <div class="carrusel__puntos" id="galeriaPuntos" aria-label="Indicadores de diapositivas"></div>
+  </section>
+
+  <!-- Visor ampliado (Lightbox) con navegación Anterior/Siguiente -->
+  <div class="visor-foto" id="visorFoto" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Visor de fotografías">
+    <button type="button" class="visor-foto__cerrar" id="visorFotoCerrar" aria-label="Cerrar visor">&times;</button>
+    <button type="button" class="visor-foto__nav visor-foto__nav--prev" id="visorFotoPrev" aria-label="Fotografía anterior">&#8249;</button>
+    <figure class="visor-foto__marco">
+      <img src="" alt="" id="visorFotoImg">
+      <figcaption class="visor-foto__meta">
+        <span class="visor-foto__texto" id="visorFotoTexto"></span>
+        <span class="visor-foto__contador" id="visorFotoContador"></span>
+      </figcaption>
+    </figure>
+    <button type="button" class="visor-foto__nav visor-foto__nav--next" id="visorFotoNext" aria-label="Fotografía siguiente">&#8250;</button>
+  </div>
   <!-- ═══════════ CONTACTO ═══════════ -->
   <section id="contacto" class="seccion contacto">
     <div class="contacto__panel">
       <div class="contacto__llamado" data-revelar-grupo>
-        <p class="seccion__numero" data-revelar>04</p>
+        <p class="seccion__numero" data-revelar>05</p>
         <h2 class="contacto__titulo" data-revelar>Únete con nobleza<br>y voluntad</h2>
         <p class="contacto__entrada" data-revelar>
           Tu apoyo hace la diferencia. Escríbenos para sumarte como voluntario o
@@ -425,12 +548,14 @@
       <a href="nosotros.html">Nosotros</a> ·
       <a href="programas.html">Programas</a> ·
       <a href="valores.html">Valores</a> ·
+      <a href="alianzas.html">Alianzas</a> ·
       <a href="transparencia.html">Transparencia</a> ·
       <a href="contacto.html">Contacto</a><br>
       Sitio creado por estudiantes de Desarrollo de Software — Segundo Semestre, ISTPET (Instituto Superior Tecnológico Mayor Pedro Traversari).
     </p>
   </div>
 </footer>
+
 
 <script src="assets/js/main.js" defer></script>
 <script src="assets/js/tracker.js" defer></script>
